@@ -17,8 +17,10 @@ public abstract class SocketConnection {
 
   /**
    * Create the socket connection
-   * @param socket socket for connection 
-   * @throws IOException I/O exception while initializing the Reader/Writer objects
+   * 
+   * @param socket socket for connection
+   * @throws IOException I/O exception while initializing the Reader/Writer
+   *                     objects
    */
   protected SocketConnection(Socket socket) throws IOException {
     this.socket = socket;
@@ -28,9 +30,11 @@ public abstract class SocketConnection {
 
   /**
    * Make a new TCP connection to the given host and port.
+   * 
    * @param host the address of the server to connect to
    * @param port the port of the server to connect to
-   * @throws IOException if the connection cannot be made or there was some other I/O problem
+   * @throws IOException if the connection cannot be made or there was some other
+   *                     I/O problem
    */
   protected SocketConnection(InetAddress host, int port) throws IOException {
     this(new Socket(host, port));
@@ -38,9 +42,11 @@ public abstract class SocketConnection {
 
   /**
    * Make a new TCP connection to the given host and port.
+   * 
    * @param host the address of the server to connect to
    * @param port the port of the server to connect to
-   * @throws IOException if the connection cannot be made or there was some other I/O problem
+   * @throws IOException if the connection cannot be made or there was some other
+   *                     I/O problem
    */
   protected SocketConnection(String host, int port) throws IOException {
     this(new Socket(host, port));
@@ -68,6 +74,19 @@ public abstract class SocketConnection {
     } finally {
       close();
       handleDisconnect();
+    }
+  }
+
+  protected boolean sendMessage(String message) {
+    try {
+      out.write(message);
+      out.newLine();
+      out.flush();
+      return true;
+    } catch (IOException e) {
+      // if an error occurred while writing, close the connection and return false
+      close();
+      return false;
     }
   }
 
