@@ -1,4 +1,4 @@
-package connection.networking;
+package Connection.networking;
 
 import java.io.IOException;
 import java.net.ServerSocket;
