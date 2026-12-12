@@ -46,9 +46,4 @@ public class HumanPlayer extends AbstractPlayer {
         return null;
     }
 
-    @Override
-    public String getName() {
-      // TODO Auto-generated method stub
-      throw new UnsupportedOperationException("Unimplemented method 'getName'");
-    }
 }

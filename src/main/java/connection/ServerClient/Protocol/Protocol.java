@@ -7,7 +7,7 @@ public final class Protocol {
     public static final String HELLO = "HELLO";
     public static final String LIST = "LIST";
     public static final String ERROR = "ERROR";
-    public static final String SEPARATOR = "~";
+    public static final String SEPARATOR = " ~ ";
     public static final String ALREADYLOGGEDIN = "ALREADYLOGGEDIN";
     public static final String MOVE = "MOVE";
     public static final String LOGIN = "LOGIN";
