@@ -174,10 +174,10 @@ public class Board {
     int col = index % DIM;
 
     if (row > 0) {
-      result.add(index + DIM);
+      result.add(index - DIM);
     }
     if (row < DIM - 1) {
-      result.add(index - DIM);
+      result.add(index + DIM);
     }
     if (col > 0) {
       result.add(index - 1);
