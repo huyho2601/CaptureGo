@@ -1,4 +1,4 @@
-package capturego;
+package capturego.model;
 
 public class CaptureGoMove implements Move {
 

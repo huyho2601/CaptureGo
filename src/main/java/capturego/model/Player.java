@@ -1,4 +1,4 @@
-package capturego;
+package capturego.model;
 
 public interface Player {
 

@@ -1,4 +1,4 @@
-package capturego;
+package capturego.model;
 
 /**
  * A player of a game.
